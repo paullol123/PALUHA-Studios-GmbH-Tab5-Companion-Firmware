@@ -2,7 +2,7 @@
 
 Firmware that turns the [M5Stack Tab5](https://shop.m5stack.com/) into a wireless control panel for live events and studios. By PALUHA Studios.
 
-https://github.com/user-attachments/assets/1d5eca64-fda7-4809-90d4-bb17b45abb3a
+<video src="https://github.com/user-attachments/assets/1d5eca64-fda7-4809-90d4-bb17b45abb3a" controls width="100%"></video>
 
 ![The Tab5 and its battery](docs/render.gif)
 
@@ -64,7 +64,7 @@ Are you interested in the software? Do you want to take part in its development 
 
 ## Installation
 
-https://github.com/user-attachments/assets/a68fe062-678d-4191-ac70-ceeb095d86ac
+<video src="https://github.com/user-attachments/assets/a68fe062-678d-4191-ac70-ceeb095d86ac" controls width="100%"></video>
 
 You need:
 
